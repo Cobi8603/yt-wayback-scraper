@@ -1,0 +1,6 @@
+{
+  "name": "Youtube Wayback Scraper",
+  "description": "Retrieve deleted or private YouTube videos and playlists archived on the Wayback Machine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
